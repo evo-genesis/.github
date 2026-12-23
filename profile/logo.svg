@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="EVO: Genesis">
+  <rect width="200" height="200" rx="28" fill="#0B1D26"/>
+  <g transform="translate(-3.8 -5.1) scale(0.98) rotate(-25 100 100)">
+    <path d="M139 100C150 101 150 86 159 86C168 86 168 112 177 112C184 112 188 106 190 99" fill="none" stroke="#4FD0C0" stroke-width="8" stroke-linecap="round"/>
+    <path d="M139 100C120 91 112 61 66 61A39 39 0 0 0 66 139C112 139 120 109 139 100Z" fill="#17424C" stroke="#4FD0C0" stroke-width="8" stroke-linejoin="round"/>
+    <circle cx="66" cy="100" r="17" fill="#F4C95D"/>
+    <ellipse cx="98" cy="89" rx="9" ry="6" transform="rotate(28 98 89)" fill="#8CCB7E"/>
+    <ellipse cx="98" cy="111" rx="9" ry="6" transform="rotate(-28 98 111)" fill="#8CCB7E"/>
+    <circle cx="43" cy="87" r="4.5" fill="#EA86B8"/>
+    <circle cx="43" cy="113" r="4.5" fill="#EA86B8"/>
+  </g>
+</svg>
